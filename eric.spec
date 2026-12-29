@@ -2,7 +2,7 @@
 %define oname %{name}7
 
 Name:		eric
-Version:	26.12
+Version:	27.1
 Release:	1
 Summary:	Full featured Python and Ruby editor and IDE
 License:	GPL-2.0-or-later
